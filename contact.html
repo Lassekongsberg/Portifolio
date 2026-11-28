@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kontakt Lasse Kongsberg Martinsen." />
+    <title>Lasse Kongsberg — Kontakt</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html">Lasse Kongsberg</a>
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="index.html">Hjem</a>
+        <a class="nav-link" href="about.html">Om meg</a>
+        <a class="nav-link" href="projects.html">Prosjekter</a>
+        <a class="nav-link is-active" href="contact.html" aria-current="page">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="contact section-shell" aria-labelledby="contact-title">
+        <div class="section-heading contact-heading">
+          <p class="eyebrow">Lasse Kongsberg</p>
+          <h1 id="contact-title">Kontakt meg</h1>
+          <p class="section-intro">
+            Fyll ut skjemaet nedenfor så kommer jeg tilbake til deg så fort som
+            mulig.
+          </p>
+        </div>
+        <div class="contact-content">
+          <aside class="contact-details" aria-labelledby="contact-info-title">
+            <h2 id="contact-info-title">Kontaktinfo</h2>
+            <div class="detail-block">
+              <p class="eyebrow">E-post</p>
+              <a href="mailto:lassekm89@gmail.com">lassekm89@gmail.com</a>
+            </div>
+            <div class="detail-block">
+              <p class="eyebrow">Telefonnummer</p>
+              <a href="tel:+4798814488">98 81 44 88</a>
+            </div>
+          </aside>
+
+          <form class="contact-form" id="contact-form">
+            <p class="form-note">Alle felt merket med * er obligatoriske.</p>
+            <div class="form-row">
+              <label>
+                Navn *
+                <input name="name" type="text" placeholder="Ditt navn" required />
+              </label>
+              <label>
+                E-post *
+                <input name="email" type="email" placeholder="din@epost.no" required />
+              </label>
+            </div>
+            <label>
+              Emne *
+              <input name="subject" type="text" placeholder="Hva gjelder det?" required />
+            </label>
+            <label>
+              Melding *
+              <textarea name="message" rows="5" placeholder="Skriv meldingen din her..." required></textarea>
+            </label>
+            <div class="form-submit-row">
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+              <button class="button button-filled" type="submit">
+                Send melding <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html">Lasse Kongsberg</a>
+      <p>© <span id="year"></span> Lasse Kongsberg</p>
+      <a class="back-to-top" href="index.html">Til toppen ↑</a>
+    </footer>
+  </body>
+</html>

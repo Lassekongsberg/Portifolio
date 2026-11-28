@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Et porteføljeprosjekt laget med HTML og CSS, med refleksjon rundt designvalg."
+    />
+    <title>Lasse Kongsberg — Prosjekter</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html">Lasse Kongsberg</a>
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="index.html">Hjem</a>
+        <a class="nav-link" href="about.html">Om meg</a>
+        <a class="nav-link is-active" href="projects.html" aria-current="page">Prosjekter</a>
+        <a class="nav-link" href="contact.html">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="projects section-shell" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Utvalgt arbeid</p>
+          <h1 id="projects-title">Prosjekter</h1>
+        </div>
+
+        <article class="project">
+          <a
+            class="project-image"
+            href="img/ak1-cv.png"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Åpne CV-nettsiden fra AK1 i full størrelse"
+          >
+            <img
+              src="img/ak1-cv.png"
+              alt="CV-nettside fra AK1 med introduksjon, arbeidserfaring, utdanning og kontaktinformasjon"
+            />
+          </a>
+          <div class="project-copy">
+            <p class="eyebrow">Prosjekt 01 / AK1</p>
+            <h2>CV-nettside</h2>
+            <p>
+              Jeg utviklet en CV-nettside med HTML og CSS for å presentere
+              bakgrunnen og erfaringen min. Jeg utforsket farger og
+              knappestiler underveis, og lærte hvor viktig det er å velge
+              relevante bilder og en gjennomtenkt fargepalett.
+            </p>
+            <p>
+              Arbeidet lærte meg å ta bevisste valg rundt visuelt uttrykk og
+              innhold, slik at CV-en både er lett å bruke og gir et personlig
+              og troverdig inntrykk.
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a
+            class="project-image"
+            href="img/framework.png"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Åpne portefølje-frameworket for AK2 i full størrelse"
+          >
+            <img
+              src="img/framework.png"
+              alt="Framework fra AK2 med utkast til hjem-, om meg- og kontaktsider i blåtoner"
+            />
+          </a>
+          <div class="project-copy">
+            <p class="eyebrow">Prosjekt 02 / AK2</p>
+            <h2>Framework for porteføljen</h2>
+            <p>
+              I AK2 laget jeg et framework for porteføljen med tydelig
+              typografisk hierarki, en harmonisk palett av blåtoner og en
+              ryddig komposisjon. Tekst og portrett er plassert slik at
+              avstand og nærhet gjør innholdet lett å orientere seg i.
+            </p>
+            <p>
+              Jeg har også gjort navigasjonen tydelig ved å understreke den
+              aktive siden. De blå knappene skiller seg fra bakgrunnen og
+              fremhever viktige handlinger.
+            </p>
+            <a
+              class="button button-filled"
+              href="https://www.figma.com/design/J54XLkCayVk9EMNsjnrpwt/Untitled?node-id=0-1&t=qtx0En4SRqQBh9N3-1"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Se AK2-framework i Figma <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html">Lasse Kongsberg</a>
+      <p>© <span id="year"></span> Lasse Kongsberg</p>
+      <a class="back-to-top" href="index.html">Til toppen ↑</a>
+    </footer>
+  </body>
+</html>
