@@ -54,22 +54,6 @@ textarea {
   font: inherit;
 }
 
-.skip-link {
-  position: absolute;
-  z-index: 10;
-  top: 1rem;
-  left: 1rem;
-  padding: 0.8rem 1rem;
-  background: var(--white);
-  color: var(--navy);
-  transform: translateY(calc(-100% - 1rem));
-  transition: transform 160ms ease;
-}
-
-.skip-link:focus {
-  transform: translateY(0);
-}
-
 .site-header,
 .site-footer {
   display: flex;
@@ -84,8 +68,11 @@ textarea {
   top: 0;
   min-height: 6.5rem;
   border-bottom: 1px solid var(--line);
-  background: rgb(14 30 56 / 94%);
-  backdrop-filter: blur(14px);
+  background: var(--navy);
+}
+
+main > section:first-child {
+  border-top: 0;
 }
 
 .wordmark {
