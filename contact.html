@@ -18,7 +18,18 @@
   <body>
     <header class="site-header">
       <a class="wordmark" href="index.html">Lasse Kongsberg</a>
-      <nav class="site-nav" aria-label="Hovedmeny">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Åpne meny"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Hovedmeny">
         <a class="nav-link" href="index.html">Hjem</a>
         <a class="nav-link" href="about.html">Om meg</a>
         <a class="nav-link" href="projects.html">Prosjekter</a>

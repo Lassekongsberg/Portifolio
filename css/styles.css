@@ -87,6 +87,10 @@ main > section:first-child {
   gap: clamp(1.5rem, 4vw, 4.5rem);
 }
 
+.menu-toggle {
+  display: none;
+}
+
 .nav-link {
   position: relative;
   padding-block: 0.6rem;
@@ -378,8 +382,7 @@ h3 {
 }
 
 .about-visual {
-  position: sticky;
-  top: 8rem;
+  position: relative;
   min-height: 33rem;
   border: 1px solid var(--line);
   background: var(--navy-soft);
@@ -387,6 +390,7 @@ h3 {
 
 .about-visual img {
   position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -621,17 +625,55 @@ h3 {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 600px) and (orientation: portrait) {
   .site-header,
   .site-footer {
     padding-inline: 1.25rem;
   }
 
   .site-header {
+    display: flex;
     min-height: 5rem;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 0.7rem;
     padding-block: 0.75rem;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    margin-left: auto;
+    border: 1px solid var(--line);
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--white);
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 1.2rem;
+    height: 2px;
+    background: currentColor;
+    transition:
+      transform 180ms ease,
+      opacity 180ms ease;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(0.45rem) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-0.45rem) rotate(-45deg);
   }
 
   .wordmark {
@@ -639,11 +681,35 @@ h3 {
   }
 
   .site-nav {
-    gap: 1rem;
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    right: 1.25rem;
+    left: 1.25rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 0 0 0.5rem 0.5rem;
+    background: var(--navy);
+    box-shadow: 0 0.75rem 1.5rem rgb(0 0 0 / 25%);
+  }
+
+  .menu-toggle[aria-expanded="true"] + .site-nav {
+    display: flex;
   }
 
   .nav-link {
+    padding: 0.75rem;
+    border-radius: 0.25rem;
     font-size: 0.875rem;
+  }
+
+  .nav-link:hover,
+  .nav-link.is-active {
+    background: rgb(255 255 255 / 6%);
   }
 
   .section-shell {
