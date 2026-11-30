@@ -382,7 +382,8 @@ h3 {
 }
 
 .about-visual {
-  position: relative;
+  position: sticky;
+  top: 8rem;
   min-height: 33rem;
   border: 1px solid var(--line);
   background: var(--navy-soft);
